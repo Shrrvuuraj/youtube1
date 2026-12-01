@@ -3,6 +3,8 @@ import Trending from "./Trending";
 import Video from "./Video";
 import { User } from "lucide-react";
 
+
+
 const VideoShow = () => {
   return (
     <div className="flex-1">
@@ -16,7 +18,9 @@ const VideoShow = () => {
       </div>
 
       <div className="grid">
-          <Video link="https://randomimageurl.com/storage/images/originals/high-detail-textures-of-snow-drifts-and-crystalline-frost-in-winters-lzMI1Jku.webp" timeStamp="4000" title="Snowy MOuntain" view="2kViews" timeAfterPosted="242" channelName="The Himalays" channelIcon={<User/>} />
+          {/* <Video link="https://randomimageurl.com/storage/images/originals/high-detail-textures-of-snow-drifts-and-crystalline-frost-in-winters-lzMI1Jku.webp" timeStamp="4000" title="Snowy MOuntain" view="2kViews" timeAfterPosted="242" channelName="The Himalays" channelIcon={<User/>} /> */}
+
+          
       </div>
     </div>
   );

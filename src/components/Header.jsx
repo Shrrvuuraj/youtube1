@@ -1,10 +1,12 @@
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import { TextAlignJustify, Search, Mic, CircleUserRound } from "lucide-react";
 import { SiYoutube } from "@icons-pack/react-simple-icons";
 const call = async (search) => {
   const data = await fetch(
     `https://www.googleapis.com/youtube/v3/search?part=snippet&q=${search}&type=video&key=${import.meta.env.VITE_YOUTUBE_API_KEY}`,
   );
+
+  useEffect(async()=>{},[])
   const result = await data.json();
   // console.log(result);
 };
