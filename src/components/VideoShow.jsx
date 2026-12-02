@@ -1,20 +1,23 @@
-import React from "react";
+import React, { useEffect } from "react";
 import Trending from "./Trending";
 import Video from "./Video";
 import { User } from "lucide-react";
+import { useSelector } from "react-redux";
+import data from "../redux/features/dataSlice";
 
 
 
 const VideoShow = () => {
+  // console.log(useSelector(state=>state.data)) 
+  useEffect(()=>{
+
+  },[])
+  
   return (
     <div className="flex-1">
       <div className="w-full flex gap-2 p-2">
        <Trending content="All" />
-<Trending content="Mr Beast" />
-<Trending content="Gaming" />
-<Trending content="Music" />
-<Trending content="Live" />
-<Trending content="Cricket" />
+    
       </div>
 
       <div className="grid">

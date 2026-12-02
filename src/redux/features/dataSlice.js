@@ -1,8 +1,8 @@
 import { createSlice } from "@reduxjs/toolkit";
 
 const dataSlice = createSlice({
-  name: data,
-  initialState: null,
+  name: "data",
+  initialState: "hello",
 
   reducers: {
     update: (state, action) => {
@@ -11,6 +11,6 @@ const dataSlice = createSlice({
   },
 });
 
-export default dataSlice;
+export default dataSlice.reducer;
 
 export const { update } = dataSlice.actions;
