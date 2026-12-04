@@ -1,11 +1,37 @@
-import React from 'react'
 
-const Bars = ({icon,text}) => {
+import React from "react";
+
+const Bars = ({ icon, text, isSideBarOpen }) => {
   return (
-    <div className='flex border-2 rounded-2xl border-transparent gap-2 p-1 hover:border-black '>
-      {icon} <p>{text}</p>
-    </div>
-  )
-}
+    <div
+      className={`
+        flex items-center shrink-0
+        rounded-xl px-3 py-3
+        cursor-pointer
+        transition-colors duration-200
+        hover:bg-gray-100
+        ${isSideBarOpen ? "justify-start gap-5" : "justify-center"}
+      `}
+    >
+      <span className="shrink-0 [&>svg]:w-6 [&>svg]:h-6">
+        {icon}
+      </span>
 
-export default Bars
+      <span
+        className={`
+          whitespace-nowrap overflow-hidden
+          transition-all duration-200 ease-in-out
+          ${
+            isSideBarOpen
+              ? "opacity-100 max-w-40"
+              : "opacity-0 max-w-0"
+          }
+        `}
+      >
+        {text}
+      </span>
+    </div>
+  );
+};
+
+export default Bars;
