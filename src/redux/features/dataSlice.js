@@ -2,15 +2,21 @@ import { createSlice } from "@reduxjs/toolkit";
 
 const dataSlice = createSlice({
   name: "data",
-  initialState: "hello",
+  initialState: [],
 
   reducers: {
     update: (state, action) => {
-      state = action.payload;
+      return action.payload;
     },
   },
 });
 
 export default dataSlice.reducer;
 
+export const selectAllData=(state)=>state.data
+
 export const { update } = dataSlice.actions;
+// console.log(dataSlice)
+
+
+//  prepare ,thunk are not setup yet
