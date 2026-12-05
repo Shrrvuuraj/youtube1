@@ -20,7 +20,7 @@ import Border from "./Border";
 const Sidebar = ({ isSideBarOpen }) => {
   const sections = [
     [
-      { icon: <House />, text: "Home" },
+      { icon: <House />, text: "Home", to: "/" },
       { icon: <CircleFadingPlay />, text: "Shorts" },
     ],
     [
@@ -60,6 +60,7 @@ const Sidebar = ({ isSideBarOpen }) => {
               icon={item.icon}
               text={item.text}
               isSideBarOpen={isSideBarOpen}
+              to={item.to || "/under-work"}
             />
           ))}
         </React.Fragment>
