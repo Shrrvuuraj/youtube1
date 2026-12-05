@@ -47,7 +47,7 @@ const Sidebar = ({ isSideBarOpen }) => {
         flex flex-col gap-3 p-3
         border-r border-gray-200
         transition-[width] duration-300 ease-in-out
-        ${isSideBarOpen ? "w-60" : "w-20"}
+        ${isSideBarOpen ? "w-20" : "w-10"}
       `}
     >
       {sections.map((section, index) => (

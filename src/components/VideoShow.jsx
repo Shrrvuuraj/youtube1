@@ -29,7 +29,7 @@ const VideoShow = () => {
     <div className="flex-1">
       <div className="w-full flex gap-2 p-2">
        <Trending content="All" />
-    {data.map((ele)=>(<Video key={ele.id.videoId}/>))}
+    {/* {data.map((ele)=>(<Video key={ele.id.videoId}/>))} */}
       </div>
 
       <div className="grid">

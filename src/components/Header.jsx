@@ -5,7 +5,7 @@ import User from "./header/User";
 
 const Header = ({ setIsSideBarOpen }) => {
   return (
-    <header className="flex justify-between m-2 p-2">
+    <header className="flex justify-between items-center m-2 p-2">
       
         <LogoYT setIsSideBarOpen={setIsSideBarOpen} />
       
